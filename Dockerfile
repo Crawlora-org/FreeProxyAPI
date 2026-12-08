@@ -13,7 +13,7 @@ COPY . .
 RUN CGO_ENABLED=0 go build -trimpath -ldflags='-s -w' -o /out/freeproxyapi ./cmd/freeproxyapi \
     && CGO_ENABLED=0 go build -trimpath -ldflags='-s -w' -o /out/proxy-router ./cmd/proxy-router
 
-FROM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 LABEL org.opencontainers.image.source="https://github.com/Crawlora-org/FreeProxyAPI" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.description="Collects public proxy lists, validates them, and serves the results over HTTP."
